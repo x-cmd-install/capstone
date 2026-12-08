@@ -48,12 +48,12 @@ Total: **2,675,006** lines of code across **3553** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 19 | 12 | 1 | 3 | 17 |
-| last60d | 2026-10-07 | 0 | 47 | 16 | 5 | 5 | 47 |
-| 90d | 2026-09-07 | 1 | 73 | 18 | 11 | 9 | 71 |
-| last180d | 2026-06-09 | 2 | 142 | 19 | 27 | 19 | 134 |
-| 360d | 2025-12-11 | 9 | 226 | 23 | 52 | 27 | 206 |
-| last720d | 2024-12-16 | 15 | 351 | 27 | 118 | 60 | 316 |
+| 30d | 2026-11-08 | 0 | 19 | 13 | 1 | 3 | 15 |
+| last60d | 2026-10-09 | 0 | 46 | 17 | 5 | 5 | 35 |
+| 90d | 2026-09-09 | 1 | 70 | 19 | 11 | 9 | 68 |
+| last180d | 2026-06-11 | 2 | 142 | 19 | 27 | 19 | 129 |
+| 360d | 2025-12-13 | 9 | 226 | 24 | 52 | 27 | 202 |
+| last720d | 2024-12-18 | 15 | 348 | 27 | 118 | 58 | 314 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:24:43Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:27:21Z._
