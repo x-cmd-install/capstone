@@ -14,15 +14,15 @@ x install capstone
 
 ## 代码洞察
 
-合计: **2,675,006** 行代码（覆盖前 5 种语言、共 **3553** 个文件）。
+合计: **2,675,414** 行代码（覆盖前 5 种语言、共 **3553** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Bitbake | 1,522,501 | 123,605 | 61,866 | 201 |
-| Yaml | 857,341 | 543 | 65,343 | 1858 |
-| C | 81,882 | 5,019 | 10,048 | 202 |
+| Yaml | 857,686 | 582 | 65,351 | 1858 |
+| C | 81,936 | 5,029 | 10,058 | 202 |
 | CSharp | 65,902 | 98 | 327 | 1090 |
-| CHeader | 50,956 | 3,832 | 3,483 | 202 |
+| CHeader | 50,960 | 3,835 | 3,483 | 202 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install capstone
 ## 发布
 
 - **最新版本**: `6.0.0-Alpha11` (2026-09-21)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 9,256 · **Fork**: 1,762 · **开放 issue**: 1,456 · **贡献者**: 326
+- **Star**: 9,255 · **Fork**: 1,762 · **开放 issue**: 1,456 · **贡献者**: 326
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 1404 · **开放 PR**: 27 · **已关闭 issue**: 1129 · **开放 issue**: 327 · **提交数**: 5545
+- **发布数**: 49 · **已合并 PR**: 1405 · **开放 PR**: 27 · **已关闭 issue**: 1129 · **开放 issue**: 327 · **提交数**: 5546
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 14 | 11 | 0 | 3 | 15 |
-| last60d | 2026-10-12 | 0 | 43 | 17 | 5 | 5 | 35 |
-| 90d | 2026-09-12 | 1 | 69 | 19 | 10 | 9 | 68 |
-| last180d | 2026-06-14 | 2 | 141 | 19 | 27 | 18 | 129 |
-| 360d | 2025-12-16 | 9 | 226 | 24 | 52 | 26 | 202 |
-| last720d | 2024-12-21 | 15 | 348 | 27 | 118 | 58 | 314 |
+| 30d | 2026-11-12 | 0 | 15 | 10 | 0 | 3 | 16 |
+| last60d | 2026-10-13 | 0 | 43 | 17 | 2 | 5 | 36 |
+| 90d | 2026-09-13 | 1 | 70 | 19 | 10 | 9 | 69 |
+| last180d | 2026-06-15 | 2 | 142 | 19 | 27 | 18 | 130 |
+| 360d | 2025-12-17 | 9 | 223 | 24 | 52 | 26 | 203 |
+| last720d | 2024-12-22 | 15 | 348 | 27 | 118 | 58 | 315 |
 
 ## Release 资产
 
@@ -65,25 +65,6 @@ x install capstone
 | [capstone-devel-6.0.0-Alpha11.x86_64.rpm](https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-devel-6.0.0-Alpha11.x86_64.rpm) | 6.4 MiB | `runtime/rpm/x86_64` |
 | [libcapstone-dev_6.0.0-Alpha11_amd64.deb](https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/libcapstone-dev_6.0.0-Alpha11_amd64.deb) | 6.5 MiB | `runtime/deb/amd64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/capstone) 上共有 **231** 个发行版报告此项目。**80** 个 ✅ 已是最新上游版本，**119** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.0.9` | ✅ latest |
-| Debian 14 | `5.0.9` | ✅ latest |
-| Debian 13 | `5.0.6` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `5.0.7` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.0.2` | ⚠️ outdated |
-| Arch | `5.0.9` | ✅ latest |
-| Homebrew | `5.0.9` | ✅ latest |
-| Fedora rawhide | `5.0.6` | ⚠️ outdated |
-| Nix unstable | `5.0.9` | ✅ latest |
-| Void | `5.0.9` | ✅ latest |
-| Alpine edge | `5.0.9` | ✅ latest |
-| openSUSE Tumbleweed | `5.0.9` | ✅ latest |
-
 ## 改进这些数据
 
 capstone 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `capstone` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +74,4 @@ capstone 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:22:10Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:18:29Z._

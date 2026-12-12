@@ -14,15 +14,15 @@ x install capstone
 
 ## Code insight
 
-Total: **2,675,006** lines of code across **3553** files in the top 5 languages.
+Total: **2,675,414** lines of code across **3553** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bitbake | 1,522,501 | 123,605 | 61,866 | 201 |
-| Yaml | 857,341 | 543 | 65,343 | 1858 |
-| C | 81,882 | 5,019 | 10,048 | 202 |
+| Yaml | 857,686 | 582 | 65,351 | 1858 |
+| C | 81,936 | 5,029 | 10,058 | 202 |
 | CSharp | 65,902 | 98 | 327 | 1090 |
-| CHeader | 50,956 | 3,832 | 3,483 | 202 |
+| CHeader | 50,960 | 3,835 | 3,483 | 202 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,675,006** lines of code across **3553** files in the top 5 languages.
 ## Release
 
 - **Latest**: `6.0.0-Alpha11` (2026-09-21)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-12
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 9,256 · **Forks**: 1,762 · **Open issues**: 1,456 · **Contributors**: 326
+- **Stars**: 9,255 · **Forks**: 1,762 · **Open issues**: 1,456 · **Contributors**: 326
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 1404 · **Open PRs**: 27 · **Closed issues**: 1129 · **Open issues**: 327 · **Commits**: 5545
+- **Releases**: 49 · **Merged PRs**: 1405 · **Open PRs**: 27 · **Closed issues**: 1129 · **Open issues**: 327 · **Commits**: 5546
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 14 | 11 | 0 | 3 | 15 |
-| last60d | 2026-10-12 | 0 | 43 | 17 | 5 | 5 | 35 |
-| 90d | 2026-09-12 | 1 | 69 | 19 | 10 | 9 | 68 |
-| last180d | 2026-06-14 | 2 | 141 | 19 | 27 | 18 | 129 |
-| 360d | 2025-12-16 | 9 | 226 | 24 | 52 | 26 | 202 |
-| last720d | 2024-12-21 | 15 | 348 | 27 | 118 | 58 | 314 |
+| 30d | 2026-11-12 | 0 | 15 | 10 | 0 | 3 | 16 |
+| last60d | 2026-10-13 | 0 | 43 | 17 | 2 | 5 | 36 |
+| 90d | 2026-09-13 | 1 | 70 | 19 | 10 | 9 | 69 |
+| last180d | 2026-06-15 | 2 | 142 | 19 | 27 | 18 | 130 |
+| 360d | 2025-12-17 | 9 | 223 | 24 | 52 | 26 | 203 |
+| last720d | 2024-12-22 | 15 | 348 | 27 | 118 | 58 | 315 |
 
 ## Release assets
 
@@ -65,25 +65,6 @@ Total: **2,675,006** lines of code across **3553** files in the top 5 languages.
 | [capstone-devel-6.0.0-Alpha11.x86_64.rpm](https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-devel-6.0.0-Alpha11.x86_64.rpm) | 6.4 MiB | `runtime/rpm/x86_64` |
 | [libcapstone-dev_6.0.0-Alpha11_amd64.deb](https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/libcapstone-dev_6.0.0-Alpha11_amd64.deb) | 6.5 MiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **231** distros on [repology.org](https://repology.org/project/capstone). **80** are ✅ on the latest upstream release, **119** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.0.9` | ✅ latest |
-| Debian 14 | `5.0.9` | ✅ latest |
-| Debian 13 | `5.0.6` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `5.0.7` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.0.2` | ⚠️ outdated |
-| Arch | `5.0.9` | ✅ latest |
-| Homebrew | `5.0.9` | ✅ latest |
-| Fedora rawhide | `5.0.6` | ⚠️ outdated |
-| Nix unstable | `5.0.9` | ✅ latest |
-| Void | `5.0.9` | ✅ latest |
-| Alpine edge | `5.0.9` | ✅ latest |
-| openSUSE Tumbleweed | `5.0.9` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `capstone` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +74,4 @@ Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:22:09Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:18:28Z._
