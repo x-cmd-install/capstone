@@ -38,22 +38,22 @@ Total: **2,676,323** lines of code across **3554** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,265 · **Forks**: 1,768 · **Open issues**: 1,462 · **Contributors**: 329
+- **Stars**: 9,267 · **Forks**: 1,769 · **Open issues**: 1,463 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 1417 · **Open PRs**: 25 · **Closed issues**: 1133 · **Open issues**: 329 · **Commits**: 5558
+- **Releases**: 49 · **Merged PRs**: 1417 · **Open PRs**: 26 · **Closed issues**: 1133 · **Open issues**: 330 · **Commits**: 5558
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 24 | 11 | 0 | 8 | 24 |
-| last60d | 2026-10-18 | 0 | 47 | 14 | 2 | 10 | 40 |
-| 90d | 2026-09-18 | 1 | 80 | 16 | 10 | 14 | 76 |
-| last180d | 2026-06-20 | 2 | 147 | 17 | 27 | 23 | 136 |
-| 360d | 2025-12-22 | 9 | 234 | 22 | 53 | 31 | 214 |
-| last720d | 2024-12-27 | 15 | 360 | 25 | 121 | 61 | 325 |
+| 30d | 2026-11-18 | 0 | 20 | 12 | 0 | 9 | 24 |
+| last60d | 2026-10-19 | 0 | 46 | 15 | 2 | 11 | 40 |
+| 90d | 2026-09-19 | 1 | 78 | 17 | 10 | 15 | 76 |
+| last180d | 2026-06-21 | 2 | 147 | 18 | 27 | 24 | 136 |
+| 360d | 2025-12-23 | 9 | 234 | 23 | 53 | 32 | 214 |
+| last720d | 2024-12-28 | 15 | 360 | 26 | 121 | 61 | 325 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:16:05Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:51Z._
