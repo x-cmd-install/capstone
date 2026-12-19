@@ -14,7 +14,7 @@ x install capstone
 
 ## Code insight
 
-Total: **2,676,323** lines of code across **3554** files in the top 5 languages.
+Total: **2,676,336** lines of code across **3554** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **2,676,323** lines of code across **3554** files in the top 5 languages.
 ## Release
 
 - **Latest**: `6.0.0-Alpha11` (2026-09-21)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 9,267 · **Forks**: 1,769 · **Open issues**: 1,463 · **Contributors**: 329
+- **Stars**: 9,272 · **Forks**: 1,769 · **Open issues**: 1,463 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 1417 · **Open PRs**: 26 · **Closed issues**: 1133 · **Open issues**: 330 · **Commits**: 5558
+- **Releases**: 49 · **Merged PRs**: 1418 · **Open PRs**: 26 · **Closed issues**: 1133 · **Open issues**: 330 · **Commits**: 5559
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 20 | 12 | 0 | 9 | 24 |
-| last60d | 2026-10-19 | 0 | 46 | 15 | 2 | 11 | 40 |
-| 90d | 2026-09-19 | 1 | 78 | 17 | 10 | 15 | 76 |
-| last180d | 2026-06-21 | 2 | 147 | 18 | 27 | 24 | 136 |
-| 360d | 2025-12-23 | 9 | 234 | 23 | 53 | 32 | 214 |
-| last720d | 2024-12-28 | 15 | 360 | 26 | 121 | 61 | 325 |
+| 30d | 2026-11-19 | 0 | 20 | 11 | 0 | 9 | 25 |
+| last60d | 2026-10-20 | 0 | 46 | 15 | 2 | 11 | 41 |
+| 90d | 2026-09-20 | 1 | 79 | 17 | 10 | 15 | 77 |
+| last180d | 2026-06-22 | 2 | 148 | 18 | 27 | 24 | 137 |
+| 360d | 2025-12-24 | 9 | 235 | 23 | 53 | 32 | 215 |
+| last720d | 2024-12-29 | 15 | 360 | 26 | 121 | 60 | 326 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:51Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:08:14Z._
