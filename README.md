@@ -14,15 +14,15 @@ x install capstone
 
 ## Code insight
 
-Total: **2,676,184** lines of code across **3554** files in the top 5 languages.
+Total: **2,676,527** lines of code across **3555** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bitbake | 1,522,555 | 123,609 | 61,864 | 201 |
-| Yaml | 858,341 | 585 | 65,352 | 1859 |
-| C | 82,119 | 5,065 | 10,076 | 202 |
+| Yaml | 858,446 | 585 | 65,352 | 1859 |
+| C | 82,263 | 5,080 | 10,097 | 203 |
 | CSharp | 65,902 | 98 | 327 | 1090 |
-| CHeader | 50,973 | 3,835 | 3,483 | 202 |
+| CHeader | 51,021 | 3,841 | 3,485 | 202 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,676,184** lines of code across **3554** files in the top 5 languages.
 ## Release
 
 - **Latest**: `6.0.0-Alpha11` (2026-09-21)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 9,274 · **Forks**: 1,769 · **Open issues**: 1,463 · **Contributors**: 329
+- **Stars**: 9,275 · **Forks**: 1,768 · **Open issues**: 1,463 · **Contributors**: 330
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 1422 · **Open PRs**: 27 · **Closed issues**: 1134 · **Open issues**: 329 · **Commits**: 5563
+- **Releases**: 49 · **Merged PRs**: 1427 · **Open PRs**: 30 · **Closed issues**: 1135 · **Open issues**: 328 · **Commits**: 5568
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 22 | 12 | 0 | 9 | 26 |
-| last60d | 2026-10-21 | 0 | 48 | 16 | 3 | 10 | 42 |
-| 90d | 2026-09-21 | 1 | 82 | 18 | 11 | 14 | 78 |
-| last180d | 2026-06-23 | 2 | 150 | 19 | 27 | 23 | 138 |
-| 360d | 2025-12-25 | 9 | 239 | 24 | 54 | 31 | 216 |
-| last720d | 2024-12-30 | 15 | 364 | 27 | 122 | 59 | 329 |
+| 30d | 2026-11-21 | 0 | 25 | 16 | 0 | 9 | 24 |
+| last60d | 2026-10-22 | 0 | 51 | 20 | 3 | 10 | 43 |
+| 90d | 2026-09-22 | 0 | 85 | 21 | 11 | 14 | 79 |
+| last180d | 2026-06-24 | 2 | 154 | 22 | 26 | 23 | 143 |
+| 360d | 2025-12-26 | 9 | 244 | 27 | 54 | 31 | 223 |
+| last720d | 2024-12-31 | 15 | 369 | 30 | 122 | 59 | 334 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:52:50Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:30:52Z._
