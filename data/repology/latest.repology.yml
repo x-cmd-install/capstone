@@ -100,32 +100,6 @@
 - repo: alpine_3_19
   subrepo: community
   srcname: capstone
-  binname: py3-capstone
-  visiblename: py3-capstone
-  version: 5.0.1
-  origversion: 5.0.1-r1
-  status: outdated
-  summary: The Ultimate Disassembler (for python3)
-  maintainers:
-    - valery.kartel@gmail.com
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_3_19
-  subrepo: community
-  srcname: capstone
-  binname: py3-capstone-pyc
-  visiblename: py3-capstone-pyc
-  version: 5.0.1
-  origversion: 5.0.1-r1
-  status: outdated
-  summary: Precompiled Python bytecode for py3-capstone
-  maintainers:
-    - valery.kartel@gmail.com
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_3_19
-  subrepo: community
-  srcname: capstone
   binname: capstone
   visiblename: capstone
   version: 5.0.1
@@ -175,6 +149,32 @@
     - valery.kartel@gmail.com
   licenses:
     - BSD-3-Clause-Clear
+- repo: alpine_3_19
+  subrepo: community
+  srcname: capstone
+  binname: py3-capstone
+  visiblename: py3-capstone
+  version: 5.0.1
+  origversion: 5.0.1-r1
+  status: outdated
+  summary: The Ultimate Disassembler (for python3)
+  maintainers:
+    - valery.kartel@gmail.com
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_3_19
+  subrepo: community
+  srcname: capstone
+  binname: py3-capstone-pyc
+  visiblename: py3-capstone-pyc
+  version: 5.0.1
+  origversion: 5.0.1-r1
+  status: outdated
+  summary: Precompiled Python bytecode for py3-capstone
+  maintainers:
+    - valery.kartel@gmail.com
+  licenses:
+    - BSD-3-Clause-Clear
 - repo: alpine_3_20
   subrepo: community
   srcname: capstone
@@ -334,32 +334,6 @@
 - repo: alpine_3_22
   subrepo: community
   srcname: capstone
-  binname: py3-capstone
-  visiblename: py3-capstone
-  version: 5.0.6
-  origversion: 5.0.6-r0
-  status: outdated
-  summary: The Ultimate Disassembler (for python3)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_3_22
-  subrepo: community
-  srcname: capstone
-  binname: py3-capstone-pyc
-  visiblename: py3-capstone-pyc
-  version: 5.0.6
-  origversion: 5.0.6-r0
-  status: outdated
-  summary: Precompiled Python bytecode for py3-capstone
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_3_22
-  subrepo: community
-  srcname: capstone
   binname: capstone
   visiblename: capstone
   version: 5.0.6
@@ -409,6 +383,58 @@
     - cielesti@protonmail.com
   licenses:
     - BSD-3-Clause-Clear
+- repo: alpine_3_22
+  subrepo: community
+  srcname: capstone
+  binname: py3-capstone
+  visiblename: py3-capstone
+  version: 5.0.6
+  origversion: 5.0.6-r0
+  status: outdated
+  summary: The Ultimate Disassembler (for python3)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_3_22
+  subrepo: community
+  srcname: capstone
+  binname: py3-capstone-pyc
+  visiblename: py3-capstone-pyc
+  version: 5.0.6
+  origversion: 5.0.6-r0
+  status: outdated
+  summary: Precompiled Python bytecode for py3-capstone
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_3_23
+  subrepo: community
+  srcname: capstone
+  binname: py3-capstone
+  visiblename: py3-capstone
+  version: 5.0.9
+  origversion: 5.0.9-r0
+  status: newest
+  summary: The Ultimate Disassembler (for python3)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_3_23
+  subrepo: community
+  srcname: capstone
+  binname: py3-capstone-pyc
+  visiblename: py3-capstone-pyc
+  version: 5.0.9
+  origversion: 5.0.9-r0
+  status: newest
+  summary: Precompiled Python bytecode for py3-capstone
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause-Clear
 - repo: alpine_3_23
   subrepo: community
   srcname: capstone
@@ -461,32 +487,6 @@
     - omni+alpine@hack.org
   licenses:
     - BSD-3-Clause-Clear
-- repo: alpine_3_23
-  subrepo: community
-  srcname: capstone
-  binname: py3-capstone
-  visiblename: py3-capstone
-  version: 5.0.9
-  origversion: 5.0.9-r0
-  status: newest
-  summary: The Ultimate Disassembler (for python3)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_3_23
-  subrepo: community
-  srcname: capstone
-  binname: py3-capstone-pyc
-  visiblename: py3-capstone-pyc
-  version: 5.0.9
-  origversion: 5.0.9-r0
-  status: newest
-  summary: Precompiled Python bytecode for py3-capstone
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - BSD-3-Clause-Clear
 - repo: alpine_3_24
   subrepo: community
   srcname: capstone
@@ -526,18 +526,6 @@
     - omni+alpine@hack.org
   licenses:
     - BSD-3-Clause-Clear
-- repo: aosc
-  srcname: app-devel/capstone
-  binname: capstone
-  visiblename: capstone
-  version: 5.0.3
-  origversion: 5.0.3-1
-  status: outdated
-  summary: A lightweight multi-platform, multi-architecture disassembly framework
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
 - repo: alpine_3_24
   subrepo: community
   srcname: capstone
@@ -658,62 +646,10 @@
 - repo: alpine_edge
   subrepo: community
   srcname: capstone
-  binname: capstone
-  visiblename: capstone
-  version: 5.0.9
-  origversion: 5.0.9-r0
-  status: newest
-  summary: The Ultimate Disassembler
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_edge
-  subrepo: community
-  srcname: capstone
-  binname: capstone-dev
-  visiblename: capstone-dev
-  version: 5.0.9
-  origversion: 5.0.9-r0
-  status: newest
-  summary: The Ultimate Disassembler (development files)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_edge
-  subrepo: community
-  srcname: capstone
-  binname: capstone-static
-  visiblename: capstone-static
-  version: 5.0.9
-  origversion: 5.0.9-r0
-  status: newest
-  summary: The Ultimate Disassembler (static library)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_edge
-  subrepo: community
-  srcname: capstone
-  binname: cstool
-  visiblename: cstool
-  version: 5.0.9
-  origversion: 5.0.9-r0
-  status: newest
-  summary: cstool for capstone disassembler
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - BSD-3-Clause-Clear
-- repo: alpine_edge
-  subrepo: community
-  srcname: capstone
   binname: py3-capstone
   visiblename: py3-capstone
   version: 5.0.9
-  origversion: 5.0.9-r0
+  origversion: 5.0.9-r1
   status: newest
   summary: The Ultimate Disassembler (for python3)
   maintainers:
@@ -726,9 +662,61 @@
   binname: py3-capstone-pyc
   visiblename: py3-capstone-pyc
   version: 5.0.9
-  origversion: 5.0.9-r0
+  origversion: 5.0.9-r1
   status: newest
   summary: Precompiled Python bytecode for py3-capstone
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_edge
+  subrepo: community
+  srcname: capstone
+  binname: capstone
+  visiblename: capstone
+  version: 5.0.9
+  origversion: 5.0.9-r1
+  status: newest
+  summary: The Ultimate Disassembler
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_edge
+  subrepo: community
+  srcname: capstone
+  binname: capstone-dev
+  visiblename: capstone-dev
+  version: 5.0.9
+  origversion: 5.0.9-r1
+  status: newest
+  summary: The Ultimate Disassembler (development files)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_edge
+  subrepo: community
+  srcname: capstone
+  binname: capstone-static
+  visiblename: capstone-static
+  version: 5.0.9
+  origversion: 5.0.9-r1
+  status: newest
+  summary: The Ultimate Disassembler (static library)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause-Clear
+- repo: alpine_edge
+  subrepo: community
+  srcname: capstone
+  binname: cstool
+  visiblename: cstool
+  version: 5.0.9
+  origversion: 5.0.9-r1
+  status: newest
+  summary: cstool for capstone disassembler
   maintainers:
     - omni+alpine@hack.org
   licenses:
@@ -810,6 +798,18 @@
     - BSD
   categories:
     - Unspecified
+- repo: aosc
+  srcname: app-devel/capstone
+  binname: capstone
+  visiblename: capstone
+  version: 5.0.3
+  origversion: 5.0.3-1
+  status: outdated
+  summary: A lightweight multi-platform, multi-architecture disassembly framework
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: capstone
@@ -888,8 +888,8 @@
 - repo: arch
   subrepo: extra
   srcname: capstone
-  binname: capstone
-  visiblename: capstone
+  binname: python-capstone
+  visiblename: python-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -899,26 +899,14 @@
 - repo: arch
   subrepo: extra
   srcname: capstone
-  binname: python-capstone
-  visiblename: python-capstone
+  binname: capstone
+  visiblename: capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
   summary: Lightweight multi-platform, multi-architecture disassembly framework
   licenses:
     - BSD-3-Clause
-- repo: aur
-  srcname: capstone-git
-  binname: capstone-git
-  visiblename: capstone-git
-  version: 20250730.5302.ccbc41d3d
-  origversion: 20250730.5302.ccbc41d3d-1
-  status: rolling
-  summary: A lightweight multi-platform, multi-architecture disassembly framework.
-  maintainers:
-    - piratejon@aur
-  licenses:
-    - BSD
 - repo: aur
   srcname: mingw-w64-capstone
   binname: mingw-w64-capstone
@@ -931,11 +919,23 @@
     - grandchild@aur
   licenses:
     - BSD
+- repo: aur
+  srcname: capstone-git
+  binname: capstone-git
+  visiblename: capstone-git
+  version: 20250730.5302.ccbc41d3d
+  origversion: 20250730.5302.ccbc41d3d-1
+  status: rolling
+  summary: A lightweight multi-platform, multi-architecture disassembly framework.
+  maintainers:
+    - piratejon@aur
+  licenses:
+    - BSD
 - repo: artix
   subrepo: world
   srcname: capstone
-  binname: python-capstone
-  visiblename: python-capstone
+  binname: capstone
+  visiblename: capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -945,8 +945,8 @@
 - repo: artix
   subrepo: world
   srcname: capstone
-  binname: capstone
-  visiblename: capstone
+  binname: python-capstone
+  visiblename: python-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -1014,6 +1014,25 @@
     - builder@centos.org
   licenses:
     - BSD-3-Clause AND BSD-4-Clause AND APSL-2.0 AND NCSA AND MIT
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: capstone
+  binnames:
+    - capstone
+    - capstone-devel
+    - python3-capstone
+    - capstone-java
+    - capstone-debuginfo
+    - capstone-debugsource
+  visiblename: capstone
+  version: 4.0.2
+  origversion: 4.0.2-10.el9
+  status: outdated
+  summary: A lightweight multi-platform, multi-architecture disassembly framework
+  licenses:
+    - BSD
   categories:
     - Unspecified
 - repo: centos_stream_10
@@ -1116,26 +1135,15 @@
 - repo: conancenter
   srcname: capstone
   visiblename: capstone
+  version: 5.0.9
+  origversion: null
+  status: newest
+- repo: conancenter
+  srcname: capstone
+  visiblename: capstone
   version: 5.0.6
   origversion: null
-  status: outdated
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: capstone
-  binnames:
-    - libcapstone-dev
-    - libcapstone4
-    - capstone-tool
-    - python3-capstone
-  visiblename: capstone
-  version: 4.0.2
-  origversion: 4.0.2-3
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - bobby.prani@gmail.com
-  categories:
-    - misc
+  status: legacy
 - repo: debian_11
   subrepo: bullseye-security/main
   srcname: capstone
@@ -1153,8 +1161,25 @@
     - bobby.prani@gmail.com
   categories:
     - misc
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: capstone
+  binnames:
+    - libcapstone-dev
+    - libcapstone4
+    - capstone-tool
+    - python3-capstone
+  visiblename: capstone
+  version: 4.0.2
+  origversion: 4.0.2-3
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - bobby.prani@gmail.com
+  categories:
+    - misc
 - repo: debian_12
-  subrepo: bookworm/main
+  subrepo: bookworm-security/main
   srcname: capstone
   binnames:
     - libcapstone-dev
@@ -1171,7 +1196,7 @@
   categories:
     - misc
 - repo: debian_12
-  subrepo: bookworm-security/main
+  subrepo: bookworm/main
   srcname: capstone
   binnames:
     - libcapstone-dev
@@ -1390,25 +1415,6 @@
   visiblename: capstone
   version: 4.0.2
   origversion: 4.0.2-5.el8
-  status: outdated
-  summary: A lightweight multi-platform, multi-architecture disassembly framework
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: capstone
-  binnames:
-    - capstone
-    - capstone-devel
-    - python3-capstone
-    - capstone-java
-    - capstone-debuginfo
-    - capstone-debugsource
-  visiblename: capstone
-  version: 4.0.2
-  origversion: 4.0.2-10.el9
   status: outdated
   summary: A lightweight multi-platform, multi-architecture disassembly framework
   licenses:
@@ -1643,18 +1649,6 @@
     - BSD
   categories:
     - dev-libs
-- repo: nix_stable_25_05
-  srcname: capstone_4
-  visiblename: capstone
-  version: 4.0.2
-  origversion: null
-  status: legacy
-  summary: Advanced disassembly library
-  maintainers:
-    - aseipp@pobox.com
-    - code@humanleg.org.uk
-  licenses:
-    - BSD-3-Clause
 - repo: gentoo
   srcname: dev-libs/capstone
   visiblename: dev-libs/capstone
@@ -1708,6 +1702,20 @@
   summary: Disassembly framework
   licenses:
     - 3-clause BSD
+- repo: liguros_develop
+  srcname: dev-libs/capstone
+  visiblename: dev-libs/capstone
+  version: 6.0.0_alpha10
+  origversion: null
+  status: legacy
+  summary: disassembly/disassembler framework + bindings
+  maintainers:
+    - mario.haustein@hrz.tu-chemnitz.de
+    - proxy-maint@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - dev-libs
 - repo: haikuports_master
   srcname: dev-libs/capstone
   visiblename: dev-libs/capstone
@@ -1842,20 +1850,6 @@
 - repo: liguros_develop
   srcname: dev-libs/capstone
   visiblename: dev-libs/capstone
-  version: 6.0.0_alpha10
-  origversion: null
-  status: legacy
-  summary: disassembly/disassembler framework + bindings
-  maintainers:
-    - mario.haustein@hrz.tu-chemnitz.de
-    - proxy-maint@gentoo.org
-  licenses:
-    - BSD
-  categories:
-    - dev-libs
-- repo: liguros_develop
-  srcname: dev-libs/capstone
-  visiblename: dev-libs/capstone
   version: 6.0.0_alpha11
   origversion: null
   status: devel
@@ -1948,8 +1942,8 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: capstone
-  binname: capstone
-  visiblename: capstone
+  binname: python-capstone
+  visiblename: python-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -1959,8 +1953,8 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: capstone
-  binname: python-capstone
-  visiblename: python-capstone
+  binname: capstone
+  visiblename: capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -2013,8 +2007,8 @@
     - BSD-3-Clause
 - repo: msys2_clang64
   srcname: mingw-w64-capstone
-  binname: mingw-w64-clang-x86_64-capstone
-  visiblename: mingw-w64-clang-x86_64-capstone
+  binname: mingw-w64-clang-x86_64-python-capstone
+  visiblename: mingw-w64-clang-x86_64-python-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -2023,8 +2017,8 @@
     - spdx:BSD-3-Clause
 - repo: msys2_clang64
   srcname: mingw-w64-capstone
-  binname: mingw-w64-clang-x86_64-python-capstone
-  visiblename: mingw-w64-clang-x86_64-python-capstone
+  binname: mingw-w64-clang-x86_64-capstone
+  visiblename: mingw-w64-clang-x86_64-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -2075,8 +2069,8 @@
     - spdx:BSD-3-Clause
 - repo: msys2_ucrt64
   srcname: mingw-w64-capstone
-  binname: mingw-w64-ucrt-x86_64-python-capstone
-  visiblename: mingw-w64-ucrt-x86_64-python-capstone
+  binname: mingw-w64-ucrt-x86_64-capstone
+  visiblename: mingw-w64-ucrt-x86_64-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -2085,8 +2079,8 @@
     - spdx:BSD-3-Clause
 - repo: msys2_ucrt64
   srcname: mingw-w64-capstone
-  binname: mingw-w64-ucrt-x86_64-capstone
-  visiblename: mingw-w64-ucrt-x86_64-capstone
+  binname: mingw-w64-ucrt-x86_64-python-capstone
+  visiblename: mingw-w64-ucrt-x86_64-python-capstone
   version: 5.0.9
   origversion: 5.0.9-1
   status: newest
@@ -2147,6 +2141,18 @@
   version: 5.0.6
   origversion: null
   status: outdated
+  summary: Advanced disassembly library
+  maintainers:
+    - aseipp@pobox.com
+    - code@humanleg.org.uk
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_05
+  srcname: capstone_4
+  visiblename: capstone
+  version: 4.0.2
+  origversion: null
+  status: legacy
   summary: Advanced disassembly library
   maintainers:
     - aseipp@pobox.com
@@ -2499,11 +2505,11 @@
   categories:
     - Development/Tools/Building
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
+  subrepo: updates/sle
   srcname: capstone
   visiblename: capstone
   version: 4.0.2
-  origversion: 4.0.2-150500.1.3
+  origversion: 4.0.2-150500.3.3.1
   status: outdated
   summary: A multi-platform, multi-architecture disassembly framework
   licenses:
@@ -2511,11 +2517,11 @@
   categories:
     - Development/Tools/Building
 - repo: opensuse_leap_15_6
-  subrepo: updates/sle
+  subrepo: main/oss
   srcname: capstone
   visiblename: capstone
   version: 4.0.2
-  origversion: 4.0.2-150500.3.3.1
+  origversion: 4.0.2-150500.1.3
   status: outdated
   summary: A multi-platform, multi-architecture disassembly framework
   licenses:
@@ -2544,7 +2550,7 @@
   categories:
     - Unspecified
 - repo: pardus_21
-  subrepo: main
+  subrepo: updates/main
   srcname: capstone
   binnames:
     - libcapstone-dev
@@ -2561,7 +2567,7 @@
   categories:
     - misc
 - repo: pardus_21
-  subrepo: updates/main
+  subrepo: main
   srcname: capstone
   binnames:
     - libcapstone-dev
@@ -3086,6 +3092,30 @@
     - bobby.prani@gmail.com
   categories:
     - universe/misc
+- repo: vaur
+  srcname: mingw-w64-capstone
+  binname: mingw-w64-capstone
+  visiblename: mingw-w64-capstone
+  version: 5.0.3
+  origversion: 5.0.3-1
+  status: outdated
+  summary: Lightweight multi-platform, multi-architecture disassembly framework (mingw-w64)
+  maintainers:
+    - grandchild@aur
+  licenses:
+    - BSD
+- repo: vaur
+  srcname: capstone-git
+  binname: capstone-git
+  visiblename: capstone-git
+  version: 20250730.5302.ccbc41d3d
+  origversion: 20250730.5302.ccbc41d3d-1
+  status: rolling
+  summary: A lightweight multi-platform, multi-architecture disassembly framework.
+  maintainers:
+    - piratejon@aur
+  licenses:
+    - BSD-3-Clause
 - repo: vcpkg
   srcname: capstone
   visiblename: capstone
