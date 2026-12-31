@@ -38,22 +38,22 @@ Total: **2,677,066** lines of code across **3555** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,311 · **Forks**: 1,776 · **Open issues**: 1,465 · **Contributors**: 330
+- **Stars**: 9,317 · **Forks**: 1,776 · **Open issues**: 1,466 · **Contributors**: 330
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 1429 · **Open PRs**: 48 · **Closed issues**: 1136 · **Open issues**: 329 · **Commits**: 5574
+- **Releases**: 49 · **Merged PRs**: 1429 · **Open PRs**: 49 · **Closed issues**: 1136 · **Open issues**: 330 · **Commits**: 5574
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 15 | 35 | 0 | 10 | 26 |
-| last60d | 2026-10-31 | 0 | 46 | 38 | 3 | 11 | 45 |
-| 90d | 2026-10-01 | 0 | 77 | 38 | 9 | 13 | 76 |
-| last180d | 2026-07-03 | 2 | 150 | 40 | 26 | 25 | 147 |
-| 360d | 2026-01-04 | 9 | 244 | 45 | 54 | 30 | 226 |
-| last720d | 2025-01-09 | 15 | 367 | 48 | 123 | 59 | 338 |
+| 30d | 2026-12-01 | 0 | 15 | 35 | 0 | 11 | 26 |
+| last60d | 2026-11-01 | 0 | 45 | 39 | 3 | 12 | 45 |
+| 90d | 2026-10-02 | 0 | 75 | 39 | 9 | 14 | 76 |
+| last180d | 2026-07-04 | 2 | 147 | 41 | 26 | 26 | 147 |
+| 360d | 2026-01-05 | 9 | 243 | 46 | 54 | 31 | 226 |
+| last720d | 2025-01-10 | 15 | 366 | 49 | 123 | 60 | 338 |
 
 ## Release assets
 
@@ -65,25 +65,6 @@ Total: **2,677,066** lines of code across **3555** files in the top 5 languages.
 | [capstone-devel-6.0.0-Alpha11.x86_64.rpm](https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-devel-6.0.0-Alpha11.x86_64.rpm) | 6.4 MiB | `runtime/rpm/x86_64` |
 | [libcapstone-dev_6.0.0-Alpha11_amd64.deb](https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/libcapstone-dev_6.0.0-Alpha11_amd64.deb) | 6.5 MiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **234** distros on [repology.org](https://repology.org/project/capstone). **81** are ✅ on the latest upstream release, **119** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.0.9` | ✅ latest |
-| Debian 14 | `5.0.9` | ✅ latest |
-| Debian 13 | `5.0.6` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `5.0.7` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.0.2` | ⚠️ outdated |
-| Arch | `5.0.9` | ✅ latest |
-| Homebrew | `5.0.9` | ✅ latest |
-| Fedora rawhide | `5.0.6` | ⚠️ outdated |
-| Nix unstable | `5.0.9` | ✅ latest |
-| Void | `5.0.9` | ✅ latest |
-| Alpine edge | `5.0.9` | ✅ latest |
-| openSUSE Tumbleweed | `5.0.9` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `capstone` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +74,4 @@ Install metadata for capstone lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:42Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:14:03Z._
